@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TheTechFreaks — Apps for Atlassian Jira</title>
-<meta name="description" content="TheTechFreaks builds focused Atlassian Forge apps for Jira: Worklog Report and Capacity Planner.">
+<meta name="description" content="TheTechFreaks builds focused Atlassian Forge apps for Jira: Worklog Report, Worklog Timer, Capacity Planner Pro and SprintPulse Retro.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c66e4'/%3E%3Crect x='7' y='16' width='4' height='9' rx='1.5' fill='%23fff'/%3E%3Crect x='14' y='11' width='4' height='14' rx='1.5' fill='%23fff'/%3E%3Crect x='21' y='6' width='4' height='19' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
 <style>
 :root{color-scheme:light;--ink:#172b4d;--muted:#44546f;--blue:#0c66e4;--blue-dark:#0747a6;--line:#dfe1e6;--bg:#f7f8fa;--card:#fff;--tint:#e9f2ff}
@@ -25,7 +25,7 @@ header{background:linear-gradient(120deg,var(--blue-dark),var(--blue));color:#ff
 section{padding:48px 0 8px}
 h2{font-size:1.6rem;margin:0 0 6px}
 .lead{color:var(--muted);margin:0 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
 .card h3{margin:0 0 4px;font-size:1.2rem}
 .tag{display:inline-block;align-self:flex-start;font-size:.78rem;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--tint);color:var(--blue-dark);margin-bottom:10px}
@@ -55,7 +55,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   </div>
   <div class="wrap hero">
     <h1>Focused apps that make Jira data useful</h1>
-    <p>TheTechFreaks is an Atlassian Marketplace partner building apps for Jira Cloud on Atlassian Forge — for teams that want clearer worklogs and realistic sprint plans.</p>
+    <p>TheTechFreaks is an Atlassian Marketplace partner building apps for Jira Cloud on Atlassian Forge — for teams that want accurate time tracking, clearer worklogs, realistic sprint plans and better retrospectives.</p>
     <a class="cta" href="#apps">See our apps</a>
   </div>
 </header>
@@ -81,8 +81,23 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         </div>
       </article>
       <article class="card">
+        <span class="tag">Available on Atlassian Marketplace</span>
+        <h3>Worklog Timer for Jira</h3>
+        <p>Start a timer on any Jira issue, close your laptop, come back tomorrow &mdash; the time is still right. Stop it, describe the work, and it becomes an ordinary Jira worklog.</p>
+        <ul>
+          <li>Timer runs on the server: refreshes and closed tabs never lose time</li>
+          <li>Logs a real Jira worklog with your comment</li>
+          <li>Daily targets, history, and long-timer alerts</li>
+        </ul>
+        <div class="links">
+          <a href="worklog-timer/">Documentation</a>
+          <a href="worklog-timer/privacy-policy.html">Privacy policy</a>
+          <a href="worklog-timer/terms-of-use.html">Terms of use</a>
+        </div>
+      </article>
+      <article class="card">
         <span class="tag">Coming to Atlassian Marketplace</span>
-        <h3>Capacity Planner for Jira</h3>
+        <h3>Capacity Planner Pro for Jira</h3>
         <p>Plan sprint capacity per person and forecast what your team will really deliver, using what your past sprints actually show.</p>
         <ul>
           <li>Capacity templates, holidays and leave by location</li>
@@ -94,6 +109,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <a href="https://ravee-acharya.github.io/capacity-planner/privacy-policy.html">Privacy policy</a>
         </div>
       </article>
+      <article class="card">
+        <span class="tag">New</span>
+        <h3>SprintPulse Retro for Jira</h3>
+        <p>Run agile retrospectives inside your Jira project, from icebreaker to action items &mdash; and turn every commitment into a real Jira issue.</p>
+        <ul>
+          <li>Private brainstorming, anonymous cards, live for everyone</li>
+          <li>Grouping, dot voting, timer and spotlight for facilitators</li>
+          <li>Action items to Jira, plus mood and follow-through trends</li>
+        </ul>
+        <div class="links">
+          <a href="sprintpulse-retro/">Documentation</a>
+          <a href="sprintpulse-retro/privacy-policy.html">Privacy policy</a>
+          <a href="sprintpulse-retro/terms-of-use.html">Terms of use</a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -103,7 +133,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <div class="pillars">
       <div class="pillar"><strong>Runs on Atlassian Forge</strong>Hosted and stored by Atlassian, with no servers of our own holding your data.</div>
       <div class="pillar"><strong>Your permissions, nothing more</strong>Apps read Jira as the signed-in user, so people only see what Jira already shows them.</div>
-      <div class="pillar"><strong>Read-only on your work</strong>Our apps report and plan; they never change your issues.</div>
+      <div class="pillar"><strong>Changes only what you ask</strong>Our reporting and planning apps are read-only. Worklog Timer logs only the time you save, and SprintPulse Retro creates only the issues you push to Jira.</div>
     </div>
   </section>
 
@@ -113,7 +143,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p>Questions, bug reports or feature ideas — we'd like to hear from you.</p>
       <p><strong>Email:</strong> <a href="mailto:support@sportscentral.biz">support@sportscentral.biz</a><br>
       <strong>Capacity Planner issues:</strong> <a href="https://github.com/ravee-acharya/capacity-planner/issues">github.com/ravee-acharya/capacity-planner/issues</a><br>
-      <strong>Worklog Report issues:</strong> <a href="https://github.com/ravee-acharya/worklog-report/issues">github.com/ravee-acharya/worklog-report/issues</a></p>
+      <strong>Worklog Report issues:</strong> <a href="https://github.com/ravee-acharya/worklog-report/issues">github.com/ravee-acharya/worklog-report/issues</a><br>
+      <strong>SprintPulse Retro issues:</strong> <a href="https://github.com/ravee-acharya/sprintpulse-retro/issues">github.com/ravee-acharya/sprintpulse-retro/issues</a></p>
     </div>
   </section>
 </main>
